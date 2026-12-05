@@ -1,0 +1,139 @@
+{
+ "started_at": "2026-12-04T05:42:01+01:00",
+ "kind": "morning",
+ "model_version": "1.1.0",
+ "steps": [
+  {
+   "step": "open-meteo",
+   "ok": true,
+   "past_days": 3,
+   "requests": 5,
+   "weight": 848.9,
+   "variables": {
+    "daily": [
+     "precipitation_sum",
+     "temperature_2m_mean",
+     "temperature_2m_max",
+     "temperature_2m_min",
+     "et0_fao_evapotranspiration",
+     "sunshine_duration",
+     "shortwave_radiation_sum",
+     "relative_humidity_2m_mean",
+     "dew_point_2m_mean",
+     "precipitation_hours"
+    ],
+    "hourly": [
+     "soil_temperature_6cm",
+     "soil_moisture_3_to_9cm",
+     "soil_moisture_9_to_27cm"
+    ]
+   }
+  },
+  {
+   "step": "scores",
+   "ok": true,
+   "points": 653,
+   "units": 653,
+   "absent_points": 0,
+   "suspect_points": 6,
+   "dates": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ]
+  }
+ ],
+ "warnings": [
+  "6 points météo à cumul de pluie atypique par rapport aux voisins (confiance réduite)"
+ ],
+ "ok": true,
+ "qc": {
+  "missing_rate": {
+   "precip": 0.0,
+   "tmean": 0.0,
+   "tmax": 0.0,
+   "tmin": 0.0,
+   "et0": 0.0,
+   "tsoil": 0.0,
+   "sm": 0.0,
+   "sm2": 0.0,
+   "rh": 0.0
+  },
+  "out_of_range": {
+   "precip": 0,
+   "tmean": 0,
+   "tmax": 0,
+   "tmin": 0,
+   "et0": 0,
+   "tsoil": 0,
+   "sm": 0,
+   "sm2": 0,
+   "rh": 0
+  },
+  "spatial_outliers": [
+   {
+    "lat": 43.938,
+    "lon": -0.499,
+    "rain30": 41.2,
+    "neighbours": 125.8
+   },
+   {
+    "lat": 44.718,
+    "lon": -0.659,
+    "rain30": 144.0,
+    "neighbours": 71.4
+   },
+   {
+    "lat": 44.778,
+    "lon": -0.659,
+    "rain30": 72.3,
+    "neighbours": 140.4
+   },
+   {
+    "lat": 44.838,
+    "lon": -0.659,
+    "rain30": 142.7,
+    "neighbours": 74.8
+   },
+   {
+    "lat": 45.018,
+    "lon": -0.739,
+    "rain30": 145.2,
+    "neighbours": 75.1
+   },
+   {
+    "lat": 45.138,
+    "lon": -0.739,
+    "rain30": 130.4,
+    "neighbours": 74.3
+   }
+  ],
+  "flat_series_points": 0,
+  "first_valid_day": "2026-08-04",
+  "history_days": 122,
+  "model_moisture_envelopes": [
+   [
+    0.051,
+    0.329
+   ],
+   [
+    0.051,
+    0.323
+   ]
+  ]
+ },
+ "finished_at": "2026-12-04T05:43:44+01:00",
+ "duration_s": 102.5
+}

@@ -1,0 +1,772 @@
+{
+ "generated_at": "2026-12-12T08:56:24+00:00",
+ "period": [
+  "2015-01-01",
+  "2026-12-05"
+ ],
+ "n_obs_total": 65,
+ "n_obs_by_source": {
+  "iNaturalist": 55,
+  "GBIF": 10
+ },
+ "n_obs_by_species": {
+  "edulis": 38,
+  "aereus": 17,
+  "reticulatus": 9,
+  "pinophilus": 1
+ },
+ "n_min": 30,
+ "anchors": [
+  {
+   "lat": 44.75,
+   "lon": -0.5,
+   "n_obs": 8,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 44.75,
+   "lon": -1.0,
+   "n_obs": 4,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 44.5,
+   "lon": -1.0,
+   "n_obs": 4,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 44.75,
+   "lon": -0.75,
+   "n_obs": 4,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 45.25,
+   "lon": -1.0,
+   "n_obs": 4,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 44.5,
+   "lon": 0.25,
+   "n_obs": 3,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 45.25,
+   "lon": 0.25,
+   "n_obs": 2,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 45.25,
+   "lon": -1.25,
+   "n_obs": 2,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 44.0,
+   "lon": -1.25,
+   "n_obs": 2,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 45.0,
+   "lon": -1.0,
+   "n_obs": 2,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 44.25,
+   "lon": -0.75,
+   "n_obs": 2,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 45.25,
+   "lon": 0.5,
+   "n_obs": 2,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 45.25,
+   "lon": -0.5,
+   "n_obs": 2,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 45.0,
+   "lon": -1.25,
+   "n_obs": 1,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  },
+  {
+   "lat": 45.0,
+   "lon": -0.75,
+   "n_obs": 1,
+   "ru_mm": 35,
+   "lithology": "inconnue"
+  }
+ ],
+ "temporal": {
+  "all": {
+   "v1": {
+    "model_vs_year": {
+     "n": 43,
+     "auc": 0.897,
+     "ci90": [
+      0.869,
+      0.922
+     ],
+     "conclusive": true
+    },
+    "season_only_vs_year": {
+     "n": 43,
+     "auc": 0.822,
+     "ci90": [
+      0.792,
+      0.853
+     ],
+     "conclusive": true
+    },
+    "model_vs_pm30days": {
+     "n": 43,
+     "auc": 0.668,
+     "ci90": [
+      0.621,
+      0.718
+     ],
+     "conclusive": true
+    },
+    "median_W_at_obs": 74.1
+   },
+   "v11": {
+    "model_vs_year": {
+     "n": 43,
+     "auc": 0.89,
+     "ci90": [
+      0.863,
+      0.915
+     ],
+     "conclusive": true
+    },
+    "season_only_vs_year": {
+     "n": 43,
+     "auc": 0.822,
+     "ci90": [
+      0.792,
+      0.853
+     ],
+     "conclusive": true
+    },
+    "model_vs_pm30days": {
+     "n": 43,
+     "auc": 0.657,
+     "ci90": [
+      0.61,
+      0.707
+     ],
+     "conclusive": true
+    },
+    "median_W_at_obs": 75.5
+   }
+  },
+  "edulis": {
+   "v1": {
+    "model_vs_year": {
+     "n": 26,
+     "auc": 0.927,
+     "ci90": [
+      0.911,
+      0.943
+     ],
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 26,
+     "auc": 0.896,
+     "ci90": [
+      0.871,
+      0.917
+     ],
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 26,
+     "auc": 0.694,
+     "ci90": [
+      0.627,
+      0.756
+     ],
+     "conclusive": false
+    },
+    "median_W_at_obs": 84.2
+   },
+   "v11": {
+    "model_vs_year": {
+     "n": 26,
+     "auc": 0.927,
+     "ci90": [
+      0.911,
+      0.942
+     ],
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 26,
+     "auc": 0.896,
+     "ci90": [
+      0.871,
+      0.917
+     ],
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 26,
+     "auc": 0.687,
+     "ci90": [
+      0.619,
+      0.749
+     ],
+     "conclusive": false
+    },
+    "median_W_at_obs": 85.1
+   }
+  },
+  "pinophilus": {
+   "v1": {
+    "model_vs_year": {
+     "n": 0,
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 0,
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 0,
+     "conclusive": false
+    },
+    "median_W_at_obs": null
+   },
+   "v11": {
+    "model_vs_year": {
+     "n": 0,
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 0,
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 0,
+     "conclusive": false
+    },
+    "median_W_at_obs": null
+   }
+  },
+  "aereus": {
+   "v1": {
+    "model_vs_year": {
+     "n": 10,
+     "auc": 0.897,
+     "ci90": [
+      0.862,
+      0.925
+     ],
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 10,
+     "auc": 0.722,
+     "ci90": [
+      0.682,
+      0.753
+     ],
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 10,
+     "auc": 0.603,
+     "ci90": [
+      0.52,
+      0.685
+     ],
+     "conclusive": false
+    },
+    "median_W_at_obs": 40.7
+   },
+   "v11": {
+    "model_vs_year": {
+     "n": 10,
+     "auc": 0.875,
+     "ci90": [
+      0.805,
+      0.925
+     ],
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 10,
+     "auc": 0.722,
+     "ci90": [
+      0.682,
+      0.753
+     ],
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 10,
+     "auc": 0.615,
+     "ci90": [
+      0.53,
+      0.693
+     ],
+     "conclusive": false
+    },
+    "median_W_at_obs": 53.6
+   }
+  },
+  "reticulatus": {
+   "v1": {
+    "model_vs_year": {
+     "n": 7,
+     "auc": 0.787,
+     "ci90": [
+      0.655,
+      0.891
+     ],
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 7,
+     "auc": 0.689,
+     "ci90": [
+      0.607,
+      0.778
+     ],
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 7,
+     "auc": 0.665,
+     "ci90": [
+      0.532,
+      0.79
+     ],
+     "conclusive": false
+    },
+    "median_W_at_obs": 55.0
+   },
+   "v11": {
+    "model_vs_year": {
+     "n": 7,
+     "auc": 0.774,
+     "ci90": [
+      0.678,
+      0.859
+     ],
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 7,
+     "auc": 0.689,
+     "ci90": [
+      0.607,
+      0.778
+     ],
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 7,
+     "auc": 0.605,
+     "ci90": [
+      0.481,
+      0.717
+     ],
+     "conclusive": false
+    },
+    "median_W_at_obs": 55.0
+   }
+  },
+  "research_grade_only": {
+   "v1": {
+    "model_vs_year": {
+     "n": 31,
+     "auc": 0.921,
+     "ci90": [
+      0.903,
+      0.938
+     ],
+     "conclusive": true
+    },
+    "season_only_vs_year": {
+     "n": 31,
+     "auc": 0.836,
+     "ci90": [
+      0.798,
+      0.871
+     ],
+     "conclusive": true
+    },
+    "model_vs_pm30days": {
+     "n": 31,
+     "auc": 0.709,
+     "ci90": [
+      0.659,
+      0.76
+     ],
+     "conclusive": true
+    },
+    "median_W_at_obs": 76.0
+   },
+   "v11": {
+    "model_vs_year": {
+     "n": 31,
+     "auc": 0.912,
+     "ci90": [
+      0.888,
+      0.933
+     ],
+     "conclusive": true
+    },
+    "season_only_vs_year": {
+     "n": 31,
+     "auc": 0.836,
+     "ci90": [
+      0.798,
+      0.871
+     ],
+     "conclusive": true
+    },
+    "model_vs_pm30days": {
+     "n": 31,
+     "auc": 0.697,
+     "ci90": [
+      0.651,
+      0.748
+     ],
+     "conclusive": true
+    },
+    "median_W_at_obs": 80.2
+   }
+  },
+  "odd_years": {
+   "v11": {
+    "model_vs_year": {
+     "n": 31,
+     "auc": 0.891,
+     "ci90": [
+      0.869,
+      0.912
+     ],
+     "conclusive": true
+    },
+    "season_only_vs_year": {
+     "n": 31,
+     "auc": 0.812,
+     "ci90": [
+      0.778,
+      0.848
+     ],
+     "conclusive": true
+    },
+    "model_vs_pm30days": {
+     "n": 31,
+     "auc": 0.637,
+     "ci90": [
+      0.578,
+      0.694
+     ],
+     "conclusive": true
+    },
+    "median_W_at_obs": 74.8
+   }
+  },
+  "even_years": {
+   "v11": {
+    "model_vs_year": {
+     "n": 12,
+     "auc": 0.887,
+     "ci90": [
+      0.81,
+      0.958
+     ],
+     "conclusive": false
+    },
+    "season_only_vs_year": {
+     "n": 12,
+     "auc": 0.847,
+     "ci90": [
+      0.781,
+      0.904
+     ],
+     "conclusive": false
+    },
+    "model_vs_pm30days": {
+     "n": 12,
+     "auc": 0.71,
+     "ci90": [
+      0.615,
+      0.796
+     ],
+     "conclusive": false
+    },
+    "median_W_at_obs": 82.6
+   }
+  },
+  "wet_autumns": {
+   "n": 24,
+   "auc": 0.887,
+   "ci90": [
+    0.861,
+    0.911
+   ],
+   "conclusive": false
+  },
+  "dry_autumns": {
+   "n": 19,
+   "auc": 0.894,
+   "ci90": [
+    0.839,
+    0.94
+   ],
+   "conclusive": false
+  }
+ },
+ "spatial": {
+  "all": {
+   "v1": {
+    "n": 36,
+    "auc": 0.701,
+    "ci90": [
+     0.638,
+     0.757
+    ],
+    "conclusive": true
+   },
+   "v11": {
+    "n": 36,
+    "auc": 0.685,
+    "ci90": [
+     0.618,
+     0.745
+    ],
+    "conclusive": true
+   }
+  },
+  "edulis": {
+   "v1": {
+    "n": 21,
+    "auc": 0.707,
+    "ci90": [
+     0.603,
+     0.788
+    ],
+    "conclusive": false
+   },
+   "v11": {
+    "n": 21,
+    "auc": 0.686,
+    "ci90": [
+     0.579,
+     0.776
+    ],
+    "conclusive": false
+   }
+  },
+  "pinophilus": {
+   "v1": {
+    "n": 0,
+    "conclusive": false
+   },
+   "v11": {
+    "n": 0,
+    "conclusive": false
+   }
+  },
+  "aereus": {
+   "v1": {
+    "n": 9,
+    "auc": 0.745,
+    "ci90": [
+     0.647,
+     0.833
+    ],
+    "conclusive": false
+   },
+   "v11": {
+    "n": 9,
+    "auc": 0.718,
+    "ci90": [
+     0.612,
+     0.814
+    ],
+    "conclusive": false
+   }
+  },
+  "reticulatus": {
+   "v1": {
+    "n": 6,
+    "auc": 0.613,
+    "ci90": [
+     0.518,
+     0.72
+    ],
+    "conclusive": false
+   },
+   "v11": {
+    "n": 6,
+    "auc": 0.628,
+    "ci90": [
+     0.549,
+     0.719
+    ],
+    "conclusive": false
+   }
+  },
+  "baseline_forest_cover": {
+   "n": 36,
+   "auc": 0.549,
+   "ci90": [
+    0.486,
+    0.615
+   ],
+   "conclusive": false
+  },
+  "obs_outside_forest_cells": 0,
+  "n_precise_obs": 36
+ },
+ "sensitivity": {
+  "reference_v11_edulis": {
+   "n": 26,
+   "auc": 0.927,
+   "ci90": [
+    0.911,
+    0.942
+   ],
+   "conclusive": false
+  },
+  "fenetre_pluie_-5j": {
+   "n": 26,
+   "auc": 0.921,
+   "ci90": [
+    0.904,
+    0.938
+   ],
+   "conclusive": false
+  },
+  "fenetre_pluie_+5j": {
+   "n": 26,
+   "auc": 0.928,
+   "ci90": [
+    0.912,
+    0.943
+   ],
+   "conclusive": false
+  },
+  "ru_22mm": {
+   "n": 26,
+   "auc": 0.925,
+   "ci90": [
+    0.91,
+    0.941
+   ],
+   "conclusive": false
+  },
+  "ru_55mm": {
+   "n": 26,
+   "auc": 0.926,
+   "ci90": [
+    0.91,
+    0.942
+   ],
+   "conclusive": false
+  },
+  "kc_0.5": {
+   "n": 26,
+   "auc": 0.926,
+   "ci90": [
+    0.91,
+    0.941
+   ],
+   "conclusive": false
+  },
+  "kc_0.8": {
+   "n": 26,
+   "auc": 0.926,
+   "ci90": [
+    0.91,
+    0.941
+   ],
+   "conclusive": false
+  },
+  "seuils_M_0.10-0.60": {
+   "n": 26,
+   "auc": 0.925,
+   "ci90": [
+    0.909,
+    0.941
+   ],
+   "conclusive": false
+  },
+  "modele_humidite_seul": {
+   "n": 26,
+   "auc": 0.925,
+   "ci90": [
+    0.908,
+    0.941
+   ],
+   "conclusive": false
+  },
+  "bilan_hydrique_seul": {
+   "n": 26,
+   "auc": 0.926,
+   "ci90": [
+    0.91,
+    0.942
+   ],
+   "conclusive": false
+  }
+ },
+ "bias": {
+  "weekend_share": 0.292,
+  "weekend_expected": 0.286,
+  "median_dist_obs_km": 46.0,
+  "median_dist_forest_km": 65.0,
+  "by_month": {
+   "1": 1,
+   "4": 6,
+   "5": 2,
+   "6": 1,
+   "7": 4,
+   "8": 1,
+   "9": 8,
+   "10": 31,
+   "11": 11
+  }
+ },
+ "notes": [
+  "AUC = probabilité qu'une observation soit mieux classée qu'un témoin tiré au hasard ; 0,5 = hasard.",
+  "Un résultat est « concluant » seulement avec au moins 30 observations et un intervalle à 90 % qui exclut 0,5.",
+  "Les paramètres de la V1.1 n'ont pas été ajustés sur ces observations : elles constituent un jeu de test.",
+  "Observations opportunistes : biais vers les lieux accessibles, les week-ends et les années de forte fréquentation ; une absence de donnée ne signifie pas une absence de cèpes.",
+  "ERA5 (~25 km) est moins fin que les données de production ; l'humidité du sol ERA5 (0-7 / 7-28 cm) remplace celle d'Open-Meteo (3-9 / 9-27 cm).",
+  "Ces chiffres ne mesurent PAS une précision prédictive ; ils indiquent si le classement va dans le bon sens."
+ ]
+}

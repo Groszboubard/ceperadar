@@ -1,0 +1,12 @@
+{
+ "started_at": "2026-12-20T22:02:29+01:00",
+ "kind": "evening",
+ "model_version": "1.1.0",
+ "steps": [],
+ "warnings": [],
+ "ok": false,
+ "error": "RuntimeError: HTTP 429 https://api.open-meteo.com/v1/forecast : {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
+ "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/ceperadar/ceperadar/pipeline/update.py\", line 169, in main\n    dates, data, meta, used_vars = openmeteo.fetch(session, lats, lons, past_days=past_days, forecast_days=8, budget=budget)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ceperadar/ceperadar/pipeline/openmeteo.py\", line 60, in fetch\n    data = http_get(session, API, params, timeout=180, retries=5, backoff=10)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ceperadar/ceperadar/pipeline/common.py\", line 119, in http_get\n    raise last  # type: ignore[misc]\n    ^^^^^^^^^^\nRuntimeError: HTTP 429 https://api.open-meteo.com/v1/forecast : {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}\n",
+ "finished_at": "2026-12-20T22:09:44+01:00",
+ "duration_s": 435.3
+}
